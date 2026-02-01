@@ -1,0 +1,50 @@
+# Python-specific
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.env
+.env.local
+.env.*
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Streamlit / web app extras
+.streamlit/
+*.log
+*.cache
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+!.vscode/settings.json   # optional: keep if you want shared settings
+!.vscode/extensions.json
+
+# macOS / Windows junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Large data / models (optional — only add if files are huge)
+# models/*.pkl
+# models/*.npy
+# data/*.zip
+# data/*.csv   # add if you don't want to upload raw data
+
+# Testing / temp
+temp/
+tmp/
