@@ -2,6 +2,8 @@
 
 A modern movie recommendation system that combines content-based and collaborative filtering approaches to suggest movies based on two factors (1) user preferences and (2) movie similarities.
 
+## Click this link to try the project out: https://movie-recommendation-system-aashil.streamlit.app/
+
 ## Features
 
 - **Hybrid Recommendations**: Combines genre-based content filtering with user collaborative filtering
@@ -26,7 +28,7 @@ A modern movie recommendation system that combines content-based and collaborati
 - **RAM**: At least 2GB free memory
 - **Storage**: ~500MB for dependencies and models
 
-## Installation
+## Installation (In case you want to run it locally)
 
 ### Option 1: Virtual Environment (Recommended)
 
